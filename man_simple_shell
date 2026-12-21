@@ -1,0 +1,5 @@
+.TH simple shell man
+.SH heading 
+.B Bold 
+.I side 
+.PP second paragraph
