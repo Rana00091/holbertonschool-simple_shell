@@ -8,7 +8,7 @@
 ##table 
 |sub1|sub2|
 |---|---|
-|'t1'|des1|
+|`t1`|des1|
 |t2|dest2|
 
 
@@ -46,5 +46,5 @@ man ./man_1_simple_shell
 ```
 
 ## AUTHORS
-Shahad Alqahtani
-Rana Alhewaity
+`Shahad Alqahtani`
+`Rana Alhewaity`
