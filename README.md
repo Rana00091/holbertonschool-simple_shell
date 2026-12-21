@@ -45,6 +45,6 @@ file tree
 man ./man_1_simple_shell
 ```
 
-## AUTHORS
+## Authors
 `Shahad Alqahtani`
 `Rana Alhewaity`
