@@ -11,15 +11,23 @@ void execute_command(char *line, char *name)
 {
 	/**/
 	pid_t pid;
-	char *args[2];
+	char *args[64];
+	int i = 0;
 
 	if (line == NULL || name == NULL)
 		return;
+
 	/*to handel spaces and cut them */
 	args[0] = strtok(line, " \t");
-	args[1] = NULL;
 	if (args[0] == NULL)
 		return;
+
+	while (args[i] != NULL && i < 63)
+	{
+		i++;
+		args[i] = strtok(NULL, " \t");
+	}
+	args[i] = NULL;
 
 	pid = fork();
 	if (pid == -1)
