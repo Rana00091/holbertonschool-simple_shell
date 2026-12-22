@@ -55,6 +55,10 @@ $ echo "/bin/ls" | ./tests/hsh
 ```
 
 ## Feartures
+`Testing memory leak`
+```bash 
+echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
+```
 
 ## Files
 
