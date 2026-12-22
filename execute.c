@@ -15,9 +15,11 @@ void execute_command(char *line, char *name)
 
 	if (line == NULL || name == NULL)
 		return;
-
-	args[0] = line;
+	/*to handel spaces and cut them */
+	args[0] = strtok(line, " \t");
 	args[1] = NULL;
+	if (args[0] == NULL)
+		return;
 
 	pid = fork();
 	if (pid == -1)
