@@ -1,14 +1,14 @@
 # Simple Shell
 
-##list :
+## list :
 - item
 -
 -
 
-##table 
+## table 
 |sub1|sub2|
 |---|---|
-|'t1'|des1|
+|`t1`|des1|
 |t2|dest2|
 
 
@@ -45,6 +45,6 @@ file tree
 man ./man_1_simple_shell
 ```
 
-## AUTHORS
-Shahad Alqahtani
-Rana Alhewaity
+## Authors
+`Shahad Alqahtani`
+`Rana Alhewaity`
