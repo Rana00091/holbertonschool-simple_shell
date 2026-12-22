@@ -3,3 +3,16 @@
 .B Bold 
 .I side 
 .PP second paragraph
+.TH HSH 1 "December 2026" "hsh 0.1" "Simple Shell Manual"
+.SH NAME
+hsh \- simple UNIX command interpreter
+.SH SYNOPSIS
+.B hsh
+.SH DESCRIPTION
+[what your shell does, and its two modes]
+.SH EXIT STATUS
+[what it returns when it ends]
+.SH EXAMPLES
+[one interactive example, one with a pipe]
+.SH AUTHORS
+[Rana Alhewaity , Shahad Alqahtani]
