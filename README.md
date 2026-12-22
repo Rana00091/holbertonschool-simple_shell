@@ -38,7 +38,8 @@ file tree
 `testing hsh 0.1`
 
 ```bash
-gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o test/hsh ./test/hsh
+gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o test/hsh 
+./test/hsh
 ```
 Output
 ```text
