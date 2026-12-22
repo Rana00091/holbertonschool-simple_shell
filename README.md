@@ -35,6 +35,25 @@ file tree
 
 ## Usage
 
+'testing hsh 0'
+
+```bash
+gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o test/hsh ./test/hsh
+```
+Output
+```text
+$ ls
+./test/hsh: No such file or directory
+$ /bin/ls         
+AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  shell.h  test
+$ /bin/date
+Wed Dec 23 00:36:08 +03 2026
+$ /bin/abc
+./test/hsh: No such file or directory
+$ echo "/bin/ls" | ./tests/hsh
+./test/hsh: No such file or directory
+```
+
 ## Feartures
 
 ## Files
