@@ -8,7 +8,7 @@
  * Return: 0 on success, -1 on failure
  */
 int main(int ac, char **av)
-{
+{	/**/
 	char *line;
 	(void)ac; /*not to be used*/
 

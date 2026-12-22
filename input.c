@@ -22,6 +22,7 @@ void print_prompt(void)
  */
 char *read_line(void)
 {
+	/**/
 	char *line = NULL;
 	ssize_t nread;
 	size_t n = 0; /*size on memory*/
