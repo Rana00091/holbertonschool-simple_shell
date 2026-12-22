@@ -35,7 +35,7 @@ file tree
 
 ## Usage
 
-'testing hsh 0.1'
+`testing hsh 0.1`
 
 ```bash
 gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o test/hsh ./test/hsh
