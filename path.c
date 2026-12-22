@@ -1,0 +1,2 @@
+/*get path */
+/* find command*/
