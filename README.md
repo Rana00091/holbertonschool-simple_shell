@@ -36,6 +36,10 @@ holbertonschool-simple_shell/
 
 
 ## Installation
+```bash
+git clone https://github.com/<username>/holbertonschool-simple_shell.git
+cd holbertonschool-simple_shell
+```
 ## Compilation
 ```bash
 gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o hsh 
