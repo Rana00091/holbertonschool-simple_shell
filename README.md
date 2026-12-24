@@ -42,8 +42,8 @@ printf "ls\nqwerty\n" | ./test/simple_shell0.3
 AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shell.h  test
 ./test/simple_shell0.3: 1: qwerty: not found
 # interactive:
-$ echo "ls" | env -u PATH ./test/simple_shell0.3
-"ls" | env -u PATH ./test/simple_shell0.3
+$ ls
+AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shell.h  test
 ```
 
 `Testing memory leak`
