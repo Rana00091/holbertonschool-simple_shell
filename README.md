@@ -56,7 +56,7 @@ $ /bin/date
 Wed Dec 23 00:36:08 +03 2026
 ```
 `Testing simple_shell0.3`
- ```text
+ ```bash
 # non-interactive:
 printf "ls\nqwerty\n" | ./test/simple_shell0.3
 AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shell.h  test
