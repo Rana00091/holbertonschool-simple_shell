@@ -7,7 +7,7 @@
  *
  * Return: nothing
  */
-void execute_command(char *line, char *name)
+int execute_command(char *line, char *name)
 {
 	pid_t pid;
 	char *args[64];/*buffer*/
@@ -15,11 +15,11 @@ void execute_command(char *line, char *name)
 	char *full;
 
 	if (line == NULL || name == NULL)
-		return;
+		return (0);
 
 	args[0] = strtok(line, " \t");/*to handel spaces and cut them */
 	if (args[0] == NULL)
-		return;
+		return (0);
 	while (args[i] != NULL && i < 63)
 	{
 		i++;
@@ -29,8 +29,9 @@ void execute_command(char *line, char *name)
 
 	full = find_command(args[0]);
 	if (full == NULL)
-	{	/*printing error* fprintf(stderr, "%s: 1: %s: not found\n", name, args[0]);*/
-		exit(127);
+	{	/*printing error*/
+		fprintf(stderr, "%s: 1: %s: not found\n", name, args[0]);
+		return (127);
 	}
 	pid = fork();
 	if (pid == -1)
@@ -48,4 +49,5 @@ void execute_command(char *line, char *name)
 		wait(NULL);
 	}
 	free(full);
+	return (0);
 }

@@ -8,7 +8,8 @@
  * Return: 0 on success, -1 on failure
  */
 int main(int ac, char **av)
-{	/**/
+{	
+	int status = 0;
 	char *line;
 	(void)ac; /*not to be used*/
 
@@ -26,9 +27,9 @@ int main(int ac, char **av)
 				free(line);
 				continue;
 			}
-			execute_command(line, av[0]);
+			status = execute_command(line, av[0]);
 			free(line);
 		}
 
-	return (0);
+	return (status);
 }
