@@ -72,6 +72,7 @@ printf "/bin/echo hello world\n/bin/ls -a test\n" | ./test/simple_shell0.2
 hello world
 .  ..  hsh  memory_leak_test_1.txt  simple_shell0.2  simple_shell0.3
 ```
+---
 `Testing simple_shell 0.3`
 ```text
 # non-interactive:
