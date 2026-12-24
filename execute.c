@@ -10,7 +10,7 @@
 void execute_command(char *line, char *name)
 {
 	pid_t pid;
-	char *args[64];
+	char *args[64];/*buffer*/
 	int i = 0;
 	char *full;
 
