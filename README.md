@@ -48,15 +48,15 @@ gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o hsh
 ## Testing
 
 `testing hsh 0.1`
-Output
 ```text
 $ /bin/ls         
 AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  shell.h  test
 $ /bin/date
 Wed Dec 23 00:36:08 +03 2026
 ```
+---
 `Testing simple_shell0.3`
- ```bash
+ ```text
 # non-interactive:
 printf "ls\nqwerty\n" | ./test/simple_shell0.3
 AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shell.h  test
