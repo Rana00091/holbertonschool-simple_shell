@@ -31,7 +31,7 @@ void execute_command(char *line, char *name)
 	if (full == NULL)
 	{	/*printing error*/
 		fprintf(stderr, "%s: 1: %s: not found\n", name, args[0]);
-		return;
+		exit(0);
 	}
 	pid = fork();
 	if (pid == -1)
