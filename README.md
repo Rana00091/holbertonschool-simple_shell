@@ -72,6 +72,14 @@ echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
 ```
 
 ## Features
+- Displays a prompt and waits for a command
+- Works in interactive and non-interactive mode
+- Runs commands with their full path (`/bin/ls`)
+- Finds commands using `PATH` (`ls`)
+- Handles arguments (`ls -l /tmp`)
+- Ignores extra spaces and empty lines
+- Prints an error if the command is not found
+- Exits on end of file (`Ctrl+D`)
 
 ## Man Page 
 ```bash
