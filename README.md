@@ -50,13 +50,11 @@ $ echo "ls" | env -u PATH ./test/simple_shell0.3
 echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
 ```
 
-## Feartures
-
+## Features
 
 ## Files
 
 ## Man Page 
-
 ```bash
 man ./man_1_simple_shell
 ```
