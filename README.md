@@ -32,7 +32,7 @@ holbertonschool-simple_shell/
 └── test
     ├── hsh
     ├── memory_leak_test_1.txt
-	├── simple_shell0.2
+    ├── simple_shell0.2
     └── simple_shell0.3
 ```
 ## Files
@@ -58,7 +58,7 @@ gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o hsh
 ```
 ## Testing
 
-`testing hsh 0.1`
+`Testing hsh 0.1`
 ```text
 $ /bin/ls         
 AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  shell.h  test
@@ -92,12 +92,10 @@ echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
 All heap blocks were freed -- no leaks are possible.
 ```
 
-
 ## Man Page 
 ```bash
 man ./man_1_simple_shell
 ```
-
 ## Authors
 `Shahad Alqahtani`
 `Rana Alhewaity`
