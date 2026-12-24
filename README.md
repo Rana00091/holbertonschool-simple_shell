@@ -1,6 +1,7 @@
 # Simple Shell
 
 ## Description
+## Requirements
 ## Project Structure
 ```text
 holbertonschool-simple_shell/
@@ -17,7 +18,16 @@ holbertonschool-simple_shell/
     ├── memory_leak_test_1.txt
     └── simple_shell0.3
 ```
-## Requirements
+## Files
+|File |	Description|
+|---|---|
+| `main.c`	| Main loop |
+| `input.c` | Prints the prompt and reads the line |
+| `execute.c` | Splits the line and runs the command |
+| `path.c`	| Finds commands in PATH |
+| `shell.h` | Includes and prototypes |
+| `man_1_simple_shell` | Manual page |
+
 
 ## Installation
 ## Compilation
@@ -52,8 +62,6 @@ echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
 ```
 
 ## Features
-
-## Files
 
 ## Man Page 
 ```bash
