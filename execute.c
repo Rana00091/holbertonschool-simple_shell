@@ -28,7 +28,7 @@ void execute_command(char *line, char *name)
 		args[i] = strtok(NULL, " \t");
 	}
 	args[i] = NULL;
-
+/* adding find_path here !! */
 	pid = fork();
 	if (pid == -1)
 	{
