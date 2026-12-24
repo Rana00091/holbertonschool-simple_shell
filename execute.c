@@ -5,7 +5,7 @@
  * @line: the command line
  * @name: the name of the command
  *
- * Return: nothing
+ * Return: exit status of command
  */
 int execute_command(char *line, char *name)
 {
@@ -13,6 +13,7 @@ int execute_command(char *line, char *name)
 	char *args[64];/*buffer*/
 	int i = 0;
 	char *full;
+	int status = 0;
 
 	if (line == NULL || name == NULL)
 		return (0);
@@ -46,8 +47,8 @@ int execute_command(char *line, char *name)
 	}
 	else
 	{
-		wait(NULL);
+		wait(&status);/*to return the number when chiled fail*/
 	}
 	free(full);
-	return (0);
+	return (WEXITSTATUS(status));
 }
