@@ -29,9 +29,8 @@ void execute_command(char *line, char *name)
 
 	full = find_command(args[0]);
 	if (full == NULL)
-	{	/*printing error*/
-		fprintf(stderr, "%s: 1: %s: not found\n", name, args[0]);
-		exit(0);
+	{	/*printing error* fprintf(stderr, "%s: 1: %s: not found\n", name, args[0]);*/
+		exit(127);
 	}
 	pid = fork();
 	if (pid == -1)
