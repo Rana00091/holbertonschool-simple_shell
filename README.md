@@ -37,10 +37,11 @@ Wed Dec 23 00:36:08 +03 2026
 ```
 `Testing simple_shell0.3`
  ```text
- $ printf "ls\n/bin/ls\nls -l /tmp\nqwerty\n" | ./test/simple_shell0.3
-"ls
-/bin/ls
-lsprintf: warning: ignoring excess arguments, starting with ‘-l’
+# non-interactive:
+printf "ls\nqwerty\n" | ./test/simple_shell0.3
+AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shell.h  test
+./test/simple_shell0.3: 1: qwerty: not found
+# interactive:
 $ echo "ls" | env -u PATH ./test/simple_shell0.3
 "ls" | env -u PATH ./test/simple_shell0.3
 ```
