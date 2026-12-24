@@ -19,14 +19,6 @@ command here
 ```c
 c code here
 ```
-
-```text
-file tree 
-├── AUTHORS
-├── README.md
-└── man_1_simple_shell
-```
---- 
 ## Description
 ## Project Structure
 ```text
