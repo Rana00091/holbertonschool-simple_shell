@@ -21,6 +21,7 @@
 ```text
 holbertonschool-simple_shell/
 |
+├── AUTHORS
 ├── README.md
 ├── execute.c
 ├── input.c
@@ -65,7 +66,7 @@ Wed Dec 23 00:36:08 +03 2026
 ```
 ---
 `Testing simple_shell 0.3`
- ```text
+```text
 # non-interactive:
 printf "ls\nqwerty\n" | ./test/simple_shell0.3
 AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shell.h  test
@@ -79,6 +80,10 @@ AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shel
 ```bash 
 echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
 ```
+```text
+All heap blocks were freed -- no leaks are possible.
+```
+
 
 ## Man Page 
 ```bash
