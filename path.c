@@ -32,11 +32,16 @@ char *get_path(void)
   */
 char *find_command(char *cmd)
 {
-	char *path;
-	char *copy;
-	char *dir;
-	char *full;
+	char *path, *copy, *dir, *full;
 	struct stat st;
+	/*if path in command return & check command*/
+	if (strchr(cmd, '/') != NULL)
+	{
+		if (stat(cmd, &st) == 0)
+			return (strdup(cmd));
+
+		return (NULL);
+	}
 
 	path = get_path();
 	if (!path)
@@ -49,7 +54,6 @@ char *find_command(char *cmd)
 	dir = strtok(copy, ":");
 	while (dir != NULL)
 	{
-		/* 2 is for / and \0*/
 		full = malloc(strlen(dir) + strlen(cmd) + 2);
 		if (!full)
 		{
@@ -58,17 +62,14 @@ char *find_command(char *cmd)
 		}
 
 		sprintf(full, "%s/%s", dir, cmd);
-		if (stat(full, &st) == 0)
+		if (stat(full, &st) == 0)/*check if path is already there*/
 		{
-			/*check if path is already there*/
 			free(copy);
 			return (full);
 		}
 		free(full);
-
 		dir = strtok(NULL, ":");/*to reach Null and stop loop*/
 	}
-
 	free(copy);
 	return (NULL);
 }

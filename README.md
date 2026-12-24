@@ -28,7 +28,22 @@ file tree
 ```
 --- 
 ## Description
-
+## Project Structure
+```text
+holbertonschool-simple_shell/
+|
+├── README.md
+├── execute.c
+├── input.c
+├── main.c
+├── man_1_simple_shell
+├── path.c
+├── shell.h
+└── test
+    ├── hsh
+    ├── memory_leak_test_1.txt
+    └── simple_shell0.3
+```
 ## Requirements
 
 ## Installation
@@ -53,6 +68,19 @@ $ /bin/abc
 ./test/hsh: No such file or directory
 $ echo "/bin/ls" | ./tests/hsh
 ./test/hsh: No such file or directory
+```
+`Testing simple_shell0.3`
+```bash
+ gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o test/simple_shell0.3
+ ./test/simple_shell0.3
+ ```
+ ```text
+ $ printf "ls\n/bin/ls\nls -l /tmp\nqwerty\n" | ./test/simple_shell0.3
+"ls
+/bin/ls
+lsprintf: warning: ignoring excess arguments, starting with ‘-l’
+$ echo "ls" | env -u PATH ./test/simple_shell0.3
+"ls" | env -u PATH ./test/simple_shell0.3
 ```
 
 ## Feartures

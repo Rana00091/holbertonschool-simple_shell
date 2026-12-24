@@ -9,36 +9,38 @@
  */
 void execute_command(char *line, char *name)
 {
-	/**/
 	pid_t pid;
 	char *args[64];
 	int i = 0;
+	char *full;
 
 	if (line == NULL || name == NULL)
 		return;
 
-	/*to handel spaces and cut them */
-	args[0] = strtok(line, " \t");
+	args[0] = strtok(line, " \t");/*to handel spaces and cut them */
 	if (args[0] == NULL)
 		return;
-
 	while (args[i] != NULL && i < 63)
 	{
 		i++;
 		args[i] = strtok(NULL, " \t");
 	}
 	args[i] = NULL;
-/* adding find_path here !! */
+
+	full = find_command(args[0]);
+	if (full == NULL)
+	{	/*printing error*/
+		fprintf(stderr, "%s: 1: %s: not found\n", name, args[0]);
+		return;
+	}
 	pid = fork();
 	if (pid == -1)
 	{
 		perror("Fork failed");
 	}
-	else if (pid == 0)
+	else if (pid == 0)/*chiled procces*/
 	{
-		/*chiled procces*/
-		/*where to go , what to do , info*/
-		execve(args[0], args, NULL);
+		execve(full, args, environ);/*where to go , what to do , info*/
 		perror(name);
 		exit(127); /*command not found*/
 	}
@@ -46,4 +48,5 @@ void execute_command(char *line, char *name)
 	{
 		wait(NULL);
 	}
+	free(full);
 }
