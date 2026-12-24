@@ -37,7 +37,7 @@ holbertonschool-simple_shell/
 
 ## Installation
 ```bash
-git clone https://github.com/<username>/holbertonschool-simple_shell.git
+git clone https://github.com/Rana00091/holbertonschool-simple_shell.git
 cd holbertonschool-simple_shell
 ```
 ## Compilation
