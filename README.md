@@ -2,6 +2,12 @@
 
 ## Description
 ## Requirements
+- All files are compiled on Ubuntu 20.04 LTS.
+- Compilation is performed using `gcc`.
+- Code must follow the Betty style guidelines.
+- No more than 5 functions per file.
+- Header files must contain include guards.
+- shell should not have any memory leaks.
 ## Project Structure
 ```text
 holbertonschool-simple_shell/
