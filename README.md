@@ -8,6 +8,15 @@
 - No more than 5 functions per file.
 - Header files must contain include guards.
 - shell should not have any memory leaks.
+## Features
+- Displays a prompt and waits for a command
+- Works in interactive and non-interactive mode
+- Runs commands with their full path (`/bin/ls`)
+- Finds commands using `PATH` (`ls`)
+- Handles arguments (`ls -l /tmp`)
+- Ignores extra spaces and empty lines
+- Prints an error if the command is not found
+- Exits on end of file (`Ctrl+D`)
 ## Project Structure
 ```text
 holbertonschool-simple_shell/
@@ -55,7 +64,7 @@ $ /bin/date
 Wed Dec 23 00:36:08 +03 2026
 ```
 ---
-`Testing simple_shell0.3`
+`Testing simple_shell 0.3`
  ```text
 # non-interactive:
 printf "ls\nqwerty\n" | ./test/simple_shell0.3
@@ -70,16 +79,6 @@ AUTHORS  README.md  execute.c  input.c  main.c  man_1_simple_shell  path.c  shel
 ```bash 
 echo "/bin/ls -l /var" | valgrind --leak-check=full ./test/hsh
 ```
-
-## Features
-- Displays a prompt and waits for a command
-- Works in interactive and non-interactive mode
-- Runs commands with their full path (`/bin/ls`)
-- Finds commands using `PATH` (`ls`)
-- Handles arguments (`ls -l /tmp`)
-- Ignores extra spaces and empty lines
-- Prints an error if the command is not found
-- Exits on end of file (`Ctrl+D`)
 
 ## Man Page 
 ```bash
