@@ -10,10 +10,11 @@
 int main(int ac, char **av)
 {	
 	int status = 0;
+        int must_exit_the_world = 0;
 	char *line;
 	(void)ac; /*not to be used*/
 
-		while (1)
+		while (!must_exit_the_world)
 		{
 			print_prompt();
 
@@ -27,7 +28,7 @@ int main(int ac, char **av)
 				free(line);
 				continue;
 			}
-			status = execute_command(line, av[0]);
+			status = execute_command(line, av[0], &must_exit_the_world);
 			free(line);
 		}
 

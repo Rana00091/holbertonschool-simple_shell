@@ -13,7 +13,7 @@ extern char **environ;
 
 void print_prompt(void);
 char *read_line(void);
-int execute_command(char *line, char *name);
+int execute_command(char *line, char *name, int *must_exit_the_world);
 char *get_path(void);
 char *find_command(char *cmd);
 #endif /* SHELL_H */

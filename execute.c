@@ -7,7 +7,7 @@
  *
  * Return: exit status of command
  */
-int execute_command(char *line, char *name)
+int execute_command(char *line, char *name, int *must_exit_the_world)
 {
 	pid_t pid;
 	char *args[64];/*buffer*/
@@ -15,7 +15,7 @@ int execute_command(char *line, char *name)
 	char *full;
 	int status = 0;
 
-	if (line == NULL || name == NULL)
+	if (line == NULL || name == NULL || must_exit_the_world == NULL)
 		return (0);
 
 	args[0] = strtok(line, " \t");/*to handel spaces and cut them */
@@ -27,6 +27,12 @@ int execute_command(char *line, char *name)
 		args[i] = strtok(NULL, " \t");
 	}
 	args[i] = NULL;
+
+	if (strcmp(args[0], "exit") == 0 && args[1] == NULL)
+	{
+		*must_exit_the_world = 1;
+		return (0);
+	}
 
 	full = find_command(args[0]);
 	if (full == NULL)
