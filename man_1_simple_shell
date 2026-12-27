@@ -1,18 +1,40 @@
-.TH simple shell man
-.SH heading 
-.B Bold 
-.I side 
-.PP second paragraph
-.TH HSH 1 "December 2026" "hsh 0.1" "Simple Shell Manual"
+.TH HSH 1 "December 2026" "hsh 1.0" "User Commands"
 .SH NAME
 hsh \- simple UNIX command interpreter
 .SH SYNOPSIS
-.B hsh
+.B ./hsh
 .SH DESCRIPTION
-[what your shell does, and its two modes]
+.B hsh
+is a simple UNIX command interpreter that reads commands from standard input and executes them.
+.PP
+In interactive mode, the shell displays a prompt before reading each command.
+In non-interactive mode, it reads commands from standard input without displaying a prompt.
+.PP
+The shell supports commands with arguments and searches for executable commands using the PATH environment variable.
+.SH BUILT-IN COMMANDS
+.TP
+.B exit
+Exits the shell without requiring arguments.
+.TP
+.B env
+Prints the current environment variables.
+.SH EXTERNAL COMMANDS
+The shell executes external programs by searching for the command in the directories listed in PATH.
+Commands may also be specified using a path.
 .SH EXIT STATUS
-[what it returns when it ends]
+The shell returns the exit status of the last executed command.
+A command that cannot be found returns 127.
 .SH EXAMPLES
-[one interactive example, one with a pipe]
+.TP
+.B ./hsh
+Starts the shell in interactive mode.
+.TP
+.B echo "Hello"
+Runs the echo command.
+.TP
+.B printf "env\\nexit\\n" | ./hsh
+Prints the environment variables and exits.
 .SH AUTHORS
-[Rana Alhewaity , Shahad Alqahtani]
+Rana Alhewaity
+.br
+Shahad Alqahtani
