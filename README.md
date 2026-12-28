@@ -1,6 +1,15 @@
 # Simple Shell
 
 ## Description
+`hsh` is a simple UNIX command interpreter written in C. It is a small version
+of `sh`, built as a Holberton School project to learn how a shell works.
+
+It reads a command from the user, splits it into words, and searches for the
+program in `PATH`. It then creates a child process with `fork`, runs the program
+with `execve`, and waits for it to finish before showing the prompt again.
+
+It works in interactive mode, where the user types commands, and in
+non-interactive mode, where commands come from a pipe or a file.
 ## Requirements
 - All files are compiled on Ubuntu 20.04 LTS.
 - Compilation is performed using `gcc`.
